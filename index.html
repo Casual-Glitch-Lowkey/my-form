@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Survey</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 60%;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      margin-top: 5px;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    fieldset {
+      margin-top: 15px;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+      padding: 10px;
+    }
+
+    legend {
+      font-weight: bold;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    input[type="submit"], input[type="reset"] {
+      width: 48%;
+      cursor: pointer;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+    }
+
+    input[type="reset"] {
+      background-color: #f44336;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Music Survey</h1>
+
+  <form>
+    <!-- Name -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <!-- Comments -->
+    <label for="comments">Tell us about your music taste:</label>
+    <textarea id="comments" name="comments" cols="60" rows="3"></textarea>
+
+    <!-- Radio Buttons -->
+    <fieldset>
+      <legend>Favorite Music Genre</legend>
+      <label><input type="radio" name="genre" value="pop"> Pop</label><br>
+      <label><input type="radio" name="genre" value="rock"> Rock</label><br>
+      <label><input type="radio" name="genre" value="hiphop"> Hip-Hop</label>
+    </fieldset>
+
+    <!-- Checkboxes -->
+    <fieldset>
+      <legend>Music Platforms You Use</legend>
+      <label><input type="checkbox" name="platform" value="spotify"> Spotify</label><br>
+      <label><input type="checkbox" name="platform" value="apple"> Apple Music</label><br>
+      <label><input type="checkbox" name="platform" value="youtube"> YouTube</label>
+    </fieldset>
+
+    <!-- Select Box -->
+    <label for="frequency">How often do you listen to music?</label>
+    <select id="frequency" name="frequency" size="3">
+      <option value="daily">Daily</option>
+      <option value="weekly">Weekly</option>
+      <option value="monthly">Monthly</option>
+      <option value="rarely">Rarely</option>
+    </select>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </div>
+  </form>
+
+  <footer>
+    <p>Jayuyn Bibb</p>
+    <p>locksmithnahchopsmith@gmail.com</p>
+  </footer>
+</div>
+
+</body>
+</html>
